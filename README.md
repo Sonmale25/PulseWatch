@@ -332,7 +332,27 @@ See [docs/TESTING.md](docs/TESTING.md) for the exact breakdown of mocked vs. liv
 
 ## 14. Screenshots & Demo
 
-No screenshots or hosted demo URL are currently included in this repository. To preview the live UI locally, follow [Running the Application](#12-running-the-application) and open `http://localhost:5173`.
+Genuine screenshots captured from the running PulseWatch application against MongoDB Atlas (a hosted live demo URL is not currently published; run locally via [Running the Application](#12-running-the-application)):
+
+### Dashboard
+Summary cards, live monitor overview with 24-hour check-based uptime and latency, and recent incidents panel.
+
+![PulseWatch Dashboard](docs/screenshots/dashboard.jpeg)
+
+### Add Monitor Modal
+Validated endpoint creation form with HTTP method, interval, timeout, expected status, thresholds, and active toggle.
+
+![PulseWatch Add Monitor Modal](docs/screenshots/add-monitor.jpeg)
+
+### Monitors
+Monitor management table with search, status filters, schedule state, and quick actions (`Details`, `Edit`, `Delete`).
+
+![PulseWatch Monitors Page](docs/screenshots/monitors.jpeg)
+
+### Monitor Details & Check History
+Configuration summary, 24-hour check-based uptime, **Run Check Now** control, and persisted check history table. *(Check history is displayed within the Monitor Details page rather than as a separate page.)*
+
+![PulseWatch Monitor Details and Check History](docs/screenshots/monitor-details.jpeg)
 
 ---
 
